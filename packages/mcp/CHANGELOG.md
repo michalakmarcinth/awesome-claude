@@ -1,5 +1,18 @@
 # @heyclaude/mcp Changelog
 
+## [0.14.10](https://github.com/JSONbored/awesome-claude/compare/mcp-v0.14.9...mcp-v0.14.10) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** move the Worker's MCP SDK, hono, express chain, sanitize-html and zod to patched releases ([#5935](https://github.com/JSONbored/awesome-claude/issues/5935)) ([5c3b869](https://github.com/JSONbored/awesome-claude/commit/5c3b8693254c0f786479f7500d6f11f8ea35316a))
+
+
+### Performance
+
+* **mcp:** parse the registry artifacts once per isolate and warm the MCP server at startup ([#5924](https://github.com/JSONbored/awesome-claude/issues/5924)) ([da247d3](https://github.com/JSONbored/awesome-claude/commit/da247d35828c0d4aae7c2f11f40b398a7feb2bf1))
+* **web:** keep the search index and each entry's prepared search text between queries ([#5914](https://github.com/JSONbored/awesome-claude/issues/5914)) ([2646cc4](https://github.com/JSONbored/awesome-claude/commit/2646cc459a3c6bacfb559e781dd700ada3d6da41))
+
 ## [0.14.9](https://github.com/JSONbored/awesome-claude/compare/mcp-v0.14.8...mcp-v0.14.9) (2026-07-30)
 
 

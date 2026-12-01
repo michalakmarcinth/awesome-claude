@@ -12,7 +12,7 @@
         templates, and statuslines.
       </p>
       <p>
-        <strong>1439+ file-backed entries</strong> stay useful as both an
+        <strong>1440+ file-backed entries</strong> stay useful as both an
         awesome-list catalog and a machine-readable registry for builders.
       </p>
       <p>
@@ -36,7 +36,7 @@
       <h3>Registry snapshot</h3>
       <table>
         <tr>
-          <td align="center"><strong>1439</strong><br><sub>entries</sub></td>
+          <td align="center"><strong>1440</strong><br><sub>entries</sub></td>
           <td align="center"><strong>10</strong><br><sub>sections</sub></td>
           <td align="center"><strong>AI-reviewed</strong><br><sub>merge gate</sub></td>
         </tr>
@@ -65,7 +65,7 @@
         </td>
 <td align="center" width="20%">
           <a href="#mcp-servers"><strong>🔌 MCP Servers</strong></a><br>
-          <code>522</code><br>
+          <code>523</code><br>
           <sub>Model Context Protocol servers and integrations.</sub>
         </td>
 <td align="center" width="20%">
@@ -293,7 +293,7 @@ packages use checksums and package trust metadata after review.
 - **[Web Async Agent Coordinator - Agents](https://heyclau.de/entry/agents/web-async-agent-coordinator)** - System-prompt agent that helps you drive Claude Code on the web: submitting long-running coding tasks to Anthropic's cloud, running independent sessions in parallel, linking GitHub repositories, tracking progress, and turning finished work into pull requests from the browser.
 - **[Zero Data Retention Compliance Agent](https://heyclau.de/entry/agents/zero-data-retention-compliance-agent)** - Community reusable agent prompt for mapping Claude Code deployments to zero data retention requirements using official ZDR docs: logging boundaries, MCP data flows, session storage, and compliance evidence checklists for security review.
 
-## 🔌 MCP Servers (522)
+## 🔌 MCP Servers (523)
 
 - **[Ableton MCP Extended](https://heyclau.de/entry/mcp/ableton-mcp-extended)** - Source-install MCP server for controlling Ableton Live from Claude, including session inspection, track and clip creation, MIDI note editing, tempo and transport control, browser item loading, arrangement workflows, device parameters, automation, external plugins, audio imports, and optional ElevenLabs.
 - **[ABMeter MCP Server](https://heyclau.de/entry/mcp/abmeter-mcp-server)** - ABMeter MCP exposes experimentation and analytics tooling over streamable HTTP for MCP clients.
@@ -340,6 +340,7 @@ packages use checksums and package trust metadata after review.
 - **[AntV MCP Server Chart](https://heyclau.de/entry/mcp/antv-mcp-server-chart)** - Visualization MCP server for generating charts, diagrams, maps, graphs, spreadsheets, and data-analysis visuals with AntV.
 - **[Apify MCP Server](https://heyclau.de/entry/mcp/apify-mcp-server)** - Official Apify MCP server for connecting Claude to Apify Actors, Actor runs, datasets, key-value stores, and Apify documentation through hosted Streamable HTTP or local stdio transports.
 - **[AppDeploy MCP Server for Claude](https://heyclau.de/entry/mcp/appdeploy-mcp-server)** - AppDeploy hosted MCP server for chat-native full-stack web app deployment with templates, QA snapshots, version rollback, and live public URLs from Claude or ChatGPT.
+- **[Apple Docs 2.0 MCP](https://heyclau.de/entry/mcp/apple-docs-2-0-mcp)** - MCP server for Apple's developer documentation, Human Interface Guidelines, App Store Connect Help, sample code and 1,700 WWDC sessions (2014–2026) with transcripts and code, with search that returns developer.apple.com's own results and an offline index of 336,629 documentation pages.
 - **[Apple Docs MCP Server](https://heyclau.de/entry/mcp/apple-docs-mcp-server)** - Third-party MCP server for searching Apple Developer Documentation, framework APIs, Swift and Objective-C references, sample code, platform compatibility, documentation updates, and WWDC session data.
 - **[ApplyKoala MCP Server for Claude](https://heyclau.de/entry/mcp/applykoala-mcp-server)** - Hosted ApplyKoala MCP server that lets Claude keep a job search in one tracker: save job postings word for word, research companies with sources, judge fit by quoting your own resume, keep recruiters and interview stories, and record every application, over streamable HTTP with OAuth.
 - **[Appwrite MCP Server for Claude](https://heyclau.de/entry/mcp/appwrite-mcp-server)** - Connect Claude to the full Appwrite backend platform — databases, authentication, serverless functions, teams, messaging, and storage — with the official Appwrite MCP server using dynamic dispatch across the entire Appwrite API surface.
